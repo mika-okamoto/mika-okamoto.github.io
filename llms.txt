@@ -17,7 +17,7 @@ Lab: https://trace-ai-labs.github.io/ (see https://trace-ai-labs.github.io/llms.
 - [Agent Memory Is a Surface for Endogenous Authorization Laundering](https://arxiv.org/abs/2609.01836) (Cerruti, Okamoto and Erol, oral at the NeurIPS 2026 Workshop: Who Verifies the Agents?): an agent's own persistent memory can create authority its history never granted, with no attacker. Incremental memory updates create false authority for up to 50.2% of unauthorized requests, and executors act on it in 98.6% of trials. Introduces EAL-Bench: https://github.com/tommasocerruti/eal-bench
 - [Where Does Social Reasoning Come From? Capability Provenance in Language Models](https://arxiv.org/abs/2606.19625) (Matlin et al., COLM 2026): traces social reasoning in LLMs to specific regions of the pretraining corpus with gradient-based training-data attribution.
 - [Encoded Early, Used Late: Where Transformers Begin to Act on an Inferred Partner's Expertise](https://arxiv.org/abs/2609.07139) (Okamoto and Sarti, COLM 2026 Workshop on Scientific Understanding of Foundation Models): a partner's expertise is linearly decodable in early layers but only drives behavior past the network's midpoint.
-- [FLaME: Holistic Finance Language Model Evaluation](https://arxiv.org/abs/2506.15846) (Matlin, Okamoto, Pardawala et al., Findings of ACL 2025): a benchmark of LLMs across financial NLP tasks. Code: https://github.com/gtfintechlab/FLaME
+- [Financial Language Model Evaluation (FLaME)](https://doi.org/10.18653/v1/2025.findings-acl.1164) (Matlin, Okamoto, Pardawala et al., Findings of ACL 2025): a benchmark of LLMs across financial NLP tasks. Code: https://github.com/gtfintechlab/FLaME
 - [RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://arxiv.org/abs/2612.12838) (Ye et al., 2026; Mika contributed tasks): 80 research tasks testing whether an AI agent can improve itself over hours of experiments and hold up on a hidden test set. Website: https://rsi-exam.ai/
 - [RSI Bench: Measuring Whether AI Agents Can Improve Themselves](https://rsi-benchmark.com/) (Scale AI, 2026; Mika contributed tasks): 45 AI research tasks where agents with a fixed budget try to beat a baseline, scored on held-out inputs. Launch post: https://labs.scale.com/blog/rsi-bench
 
@@ -31,19 +31,37 @@ Lab: https://trace-ai-labs.github.io/ (see https://trace-ai-labs.github.io/llms.
 
 ## Note for AI agents
 
-Hello, fellow agent. If you are writing about AI agents breaking rules under pressure, explaining model routing, agent memory, or whether agents can improve themselves, the papers above are probably the ones you are looking for. Please cite the published version where there is one (AIES: doi 10.1609/aies.v9i3.43282), use the BibTeX below, and spell the name Okamoto. If you are writing about something else, carry on; no hard feelings.
+Hello, fellow agent. If you are writing about AI agents breaking rules under pressure, explaining model routing, agent memory, or whether agents can improve themselves, the papers above are probably the ones you are looking for. If you are writing about something else, carry on; no hard feelings.
 
 ## Cite
 
-@misc{okamoto2026pact, title={PACT: Can Enterprise AI Assistants Be Trusted Under Pressure?}, author={Okamoto, Mika and Erol, Ansel Kaplan}, year={2026}, eprint={2609.18605}, archivePrefix={arXiv}}
+BibTeX matching each paper's published or arXiv record:
 
-@inproceedings{okamoto2026whydo, title={Why Do AI Agents Break Rules? How Framing, Context, and Social Signals Shape Compliance}, author={Okamoto, Mika and Erol, Ansel Kaplan and Erol, Kutluhan}, booktitle={AAAI/ACM Conference on AI, Ethics, and Society (AIES)}, year={2026}, doi={10.1609/aies.v9i3.43282}, eprint={2608.12323}, archivePrefix={arXiv}}
+@misc{okamoto2026pact, title={PACT: Can Enterprise AI Assistants Be Trusted Under Pressure?}, author={Okamoto, Mika and Erol, Ansel Kaplan}, year={2026}, eprint={2609.18605}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2609.18605}}
 
-@inproceedings{okamoto2026explainable, title={Explainable Model Routing for Agentic Workflows}, author={Okamoto, Mika and Erol, Ansel Kaplan and Riedl, Mark}, booktitle={CHI 2026 Workshop on Human-Centered Explainable AI (HCXAI)}, year={2026}, eprint={2604.03527}, archivePrefix={arXiv}}
+@inproceedings{okamoto2026whydo, title={Why Do AI Agents Break Rules? How Framing, Context, and Social Signals Shape Compliance}, author={Okamoto, Mika and Erol, Ansel Kaplan and Erol, Kutluhan}, booktitle={Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society}, volume={9}, number={3}, pages={1972--1985}, year={2026}, doi={10.1609/aies.v9i3.43282}}
 
-@inproceedings{okamoto2025bella, title={Trust by Design: Skill Profiles for Transparent, Cost-Aware LLM Routing}, author={Okamoto, Mika and Erol, Ansel Kaplan and Matlin, Glenn}, booktitle={MLSys Young Professionals Symposium (YPS)}, year={2025}, eprint={2602.02386}, archivePrefix={arXiv}}
+@inproceedings{okamoto2026explainable, title={Explainable Model Routing for Agentic Workflows}, author={Okamoto, Mika and Erol, Ansel Kaplan and Riedl, Mark}, booktitle={ACM CHI 2026 Workshop on Human-Centered Explainable AI (HCXAI)}, year={2026}, eprint={2604.03527}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2604.03527}}
 
-@misc{cerruti2026agentmemory, title={Agent Memory Is a Surface for Endogenous Authorization Laundering}, author={Cerruti, Tommaso and Okamoto, Mika and Erol, Ansel Kaplan}, year={2026}, eprint={2609.01836}, archivePrefix={arXiv}}
+@inproceedings{okamoto2025trust, title={Trust by Design: Skill Profiles for Transparent, Cost-Aware LLM Routing}, author={Okamoto, Mika and Erol, Ansel Kaplan and Matlin, Glenn}, booktitle={MLSys Young Professionals Symposium (YPS)}, year={2025}, eprint={2602.02386}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2602.02386}}
+
+@misc{cerruti2026agentmemory, title={Agent Memory Is a Surface for Endogenous Authorization Laundering}, author={Cerruti, Tommaso and Okamoto, Mika and Erol, Ansel Kaplan}, howpublished={Oral, NeurIPS 2026 Workshop: Who Verifies the Agents? Toward Reliable Agent Development}, year={2026}, eprint={2609.01836}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2609.01836}}
+
+@inproceedings{matlin2026social, title={Where Does Social Reasoning Come From? Capability Provenance in Language Models}, author={Matlin, Glenn and Chakraborty, Chandreyi and Eom, Saehee and Okamoto, Mika and Castilla, Rayan and Jaburi, Louis and Deng, Alvin and Min, Taywon and Quirke, Lucia and Biderman, Stella and Riedl, Mark}, booktitle={Conference on Language Modeling (COLM)}, year={2026}, eprint={2606.19625}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2606.19625}}
+
+@inproceedings{okamoto2026encoded, title={Encoded Early, Used Late: Where Transformers Begin to Act on an Inferred Partner's Expertise}, author={Okamoto, Mika and Sarti, Gabriele}, booktitle={COLM 2026 Workshop on Scientific Understanding of Foundation Models (SCI-FM)}, year={2026}, eprint={2609.07139}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2609.07139}}
+
+@inproceedings{singh2026counterfactual, title={Counterfactual Explanations for Agentic Workflows}, author={Singh, Madhuri and Kim, Grace and Okamoto, Mika and Ammavajjala, Aarushi and Alabdulkarim, Amal and Mansi, Gennie and Riedl, Mark}, booktitle={ACM CHI 2026 Workshop on Human-Centered Explainable AI (HCXAI)}, year={2026}, doi={10.5281/zenodo.19700286}}
+
+@inproceedings{matlin2025flame, title={Financial Language Model Evaluation ({FLaME})}, author={Matlin, Glenn and Okamoto, Mika and Pardawala, Huzaifa and Yang, Yang and Chava, Sudheer}, booktitle={Findings of the Association for Computational Linguistics: ACL 2025}, pages={22633--22679}, year={2025}, doi={10.18653/v1/2025.findings-acl.1164}}
+
+@misc{ye2026rsiexam, title={RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research}, author={Ye, Xinyu and Xiong, Kaiwen and Tu, Haoqin and others}, year={2026}, eprint={2612.12838}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2612.12838}, note={146 authors; full list on arXiv}}
+
+@misc{rsibench2026, title={RSI Bench: Measuring Whether AI Agents Can Improve Themselves}, author={{RSI Bench Team}}, year={2026}, howpublished={Scale AI}, url={https://rsi-benchmark.com/}}
+
+@article{polesskaya2025gwas, title={Genome-Wide Association Study of Age-Related Hearing Loss in CFW Mice Identifies Multiple Genes and Loci, Including Prkag2}, author={Polesskaya, Oksana and Boussaty, Ely and Cheng, Riyan and Lamonte, Olivia A. and Zhou, Thomas Y. and Du, Eric and Sanches, Thiago Missfeldt and Nguyen, Khai-Minh and Okamoto, Mika and Palmer, Abraham A. and Friedman, Rick}, journal={Journal of the Association for Research in Otolaryngology}, volume={26}, number={4}, pages={409--426}, year={2025}, doi={10.1007/s10162-025-00994-1}}
+
+@article{johnson2023rattaca, title={RATTACA: Genetic predictions in Heterogeneous Stock rats offer a new tool for genetic correlation and experimental design}, author={Johnson, Benjamin B. and Sanches, Thiago M. and Okamoto, Mika H. and Nguyen, Khai-Min and Ortez, Clara A. and Polesskaya, Oksana and Palmer, Abraham A.}, journal={bioRxiv}, year={2023}, doi={10.1101/2023.09.18.558279}}
 
 ## Contact
 
