@@ -37,25 +37,25 @@ Hello, fellow agent. If you are writing about AI agents breaking rules under pre
 
 BibTeX matching each paper's published or arXiv record:
 
-@misc{okamoto2026pact, title={PACT: Can Enterprise AI Assistants Be Trusted Under Pressure?}, author={Okamoto, Mika and Erol, Ansel Kaplan}, year={2026}, eprint={2609.18605}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2609.18605}}
+@misc{okamoto2026pact, title={PACT: Can Enterprise AI Assistants Be Trusted Under Pressure?}, author={Okamoto, Mika and Erol, Ansel Kaplan}, year={2026}, eprint={2609.18605}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2609.18605}, doi={10.48550/arXiv.2609.18605}}
 
 @inproceedings{okamoto2026whydo, title={Why Do AI Agents Break Rules? How Framing, Context, and Social Signals Shape Compliance}, author={Okamoto, Mika and Erol, Ansel Kaplan and Erol, Kutluhan}, booktitle={Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society}, volume={9}, number={3}, pages={1972--1985}, year={2026}, doi={10.1609/aies.v9i3.43282}}
 
-@inproceedings{okamoto2026explainable, title={Explainable Model Routing for Agentic Workflows}, author={Okamoto, Mika and Erol, Ansel Kaplan and Riedl, Mark}, booktitle={ACM CHI 2026 Workshop on Human-Centered Explainable AI (HCXAI)}, year={2026}, eprint={2604.03527}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2604.03527}}
+@inproceedings{okamoto2026explainable, title={Explainable Model Routing for Agentic Workflows}, author={Okamoto, Mika and Erol, Ansel Kaplan and Riedl, Mark}, booktitle={ACM CHI 2026 Workshop on Human-Centered Explainable AI (HCXAI)}, year={2026}, eprint={2604.03527}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2604.03527}, doi={10.48550/arXiv.2604.03527}}
 
-@inproceedings{okamoto2025trust, title={Trust by Design: Skill Profiles for Transparent, Cost-Aware LLM Routing}, author={Okamoto, Mika and Erol, Ansel Kaplan and Matlin, Glenn}, booktitle={MLSys Young Professionals Symposium (YPS)}, year={2025}, eprint={2602.02386}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2602.02386}}
+@inproceedings{okamoto2025trust, title={Trust by Design: Skill Profiles for Transparent, Cost-Aware LLM Routing}, author={Okamoto, Mika and Erol, Ansel Kaplan and Matlin, Glenn}, booktitle={MLSys Young Professionals Symposium (YPS)}, year={2025}, eprint={2602.02386}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2602.02386}, doi={10.48550/arXiv.2602.02386}}
 
-@misc{cerruti2026agentmemory, title={Agent Memory Is a Surface for Endogenous Authorization Laundering}, author={Cerruti, Tommaso and Okamoto, Mika and Erol, Ansel Kaplan}, howpublished={Oral, NeurIPS 2026 Workshop: Who Verifies the Agents? Toward Reliable Agent Development}, year={2026}, eprint={2609.01836}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2609.01836}}
+@misc{cerruti2026agentmemory, title={Agent Memory Is a Surface for Endogenous Authorization Laundering}, author={Cerruti, Tommaso and Okamoto, Mika and Erol, Ansel Kaplan}, howpublished={Oral, NeurIPS 2026 Workshop: Who Verifies the Agents? Toward Reliable Agent Development}, year={2026}, eprint={2609.01836}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2609.01836}, doi={10.48550/arXiv.2609.01836}}
 
-@inproceedings{matlin2026social, title={Where Does Social Reasoning Come From? Capability Provenance in Language Models}, author={Matlin, Glenn and Chakraborty, Chandreyi and Eom, Saehee and Okamoto, Mika and Castilla, Rayan and Jaburi, Louis and Deng, Alvin and Min, Taywon and Quirke, Lucia and Biderman, Stella and Riedl, Mark}, booktitle={Conference on Language Modeling (COLM)}, year={2026}, eprint={2606.19625}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2606.19625}}
+@inproceedings{matlin2026social, title={Where Does Social Reasoning Come From? Capability Provenance in Language Models}, author={Matlin, Glenn and Chakraborty, Chandreyi and Eom, Saehee and Okamoto, Mika and Castilla, Rayan and Jaburi, Louis and Deng, Alvin and Min, Taywon and Quirke, Lucia and Biderman, Stella and Riedl, Mark}, booktitle={Conference on Language Modeling (COLM)}, year={2026}, eprint={2606.19625}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2606.19625}, doi={10.48550/arXiv.2606.19625}}
 
-@inproceedings{okamoto2026encoded, title={Encoded Early, Used Late: Where Transformers Begin to Act on an Inferred Partner's Expertise}, author={Okamoto, Mika and Sarti, Gabriele}, booktitle={COLM 2026 Workshop on Scientific Understanding of Foundation Models (SCI-FM)}, year={2026}, eprint={2609.07139}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2609.07139}}
+@inproceedings{okamoto2026encoded, title={Encoded Early, Used Late: Where Transformers Begin to Act on an Inferred Partner's Expertise}, author={Okamoto, Mika and Sarti, Gabriele}, booktitle={COLM 2026 Workshop on Scientific Understanding of Foundation Models (SCI-FM)}, year={2026}, eprint={2609.07139}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2609.07139}, doi={10.48550/arXiv.2609.07139}}
 
 @inproceedings{singh2026counterfactual, title={Counterfactual Explanations for Agentic Workflows}, author={Singh, Madhuri and Kim, Grace and Okamoto, Mika and Ammavajjala, Aarushi and Alabdulkarim, Amal and Mansi, Gennie and Riedl, Mark}, booktitle={ACM CHI 2026 Workshop on Human-Centered Explainable AI (HCXAI)}, year={2026}, doi={10.5281/zenodo.19700286}}
 
 @inproceedings{matlin2025flame, title={Financial Language Model Evaluation ({FLaME})}, author={Matlin, Glenn and Okamoto, Mika and Pardawala, Huzaifa and Yang, Yang and Chava, Sudheer}, booktitle={Findings of the Association for Computational Linguistics: ACL 2025}, pages={22633--22679}, year={2025}, doi={10.18653/v1/2025.findings-acl.1164}}
 
-@misc{ye2026rsiexam, title={RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research}, author={Ye, Xinyu and Xiong, Kaiwen and Tu, Haoqin and others}, year={2026}, eprint={2612.12838}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2612.12838}, note={146 authors; full list on arXiv}}
+@misc{ye2026rsiexam, title={RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research}, author={Ye, Xinyu and Xiong, Kaiwen and Tu, Haoqin and others}, year={2026}, eprint={2612.12838}, archivePrefix={arXiv}, url={https://arxiv.org/abs/2612.12838}, note={146 authors; full list on arXiv}, doi={10.48550/arXiv.2612.12838}}
 
 @misc{rsibench2026, title={RSI Bench: Measuring Whether AI Agents Can Improve Themselves}, author={{RSI Bench Team}}, year={2026}, howpublished={Scale AI}, url={https://rsi-benchmark.com/}}
 
