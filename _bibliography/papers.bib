@@ -1,5 +1,36 @@
 ---
 ---
+@misc{ye2026rsiexam,
+  abbr        = {Preprint},
+  venue_type  = {preprint},
+  title       = {{RSI-Exam} 1.0: Benchmarking Recursive Self-Improvement through Executable Research},
+  author      = {Ye, Xinyu and Xiong, Kaiwen and Tu, Haoqin and Okamoto, Mika and others},
+  year        = {2026},
+  paper       = {https://arxiv.org/abs/2612.12838},
+  code        = {https://github.com/aiming-lab/RSI-Exam},
+  website     = {https://rsi-exam.ai/},
+  dataset     = {https://huggingface.co/datasets/RSI-Exam/RSI-Exam-1.0},
+  note        = {},
+  description = {A benchmark of 80 research tasks across six domains that tests whether an AI agent can improve a method or harness over hours of autonomous experiments, with the result scored once on a hidden test set. I contributed tasks.},
+  annotation  = {},
+  bibtex_show = {true}
+}
+
+@misc{rsibench2026,
+  abbr        = {Preprint},
+  venue_type  = {preprint},
+  title       = {{RSI} Bench: Measuring Whether AI Agents Can Improve Themselves},
+  author      = {Mahmoud, Anas and Rezaei, MohammadHossein and Zhuge, Mingchen and Yi, Darvin and Gosai, Advait and Okamoto, Mika and others},
+  year        = {2026},
+  paper       = {https://labs.scale.com/blog/rsi-bench},
+  code        = {https://github.com/scaleapi/rsi-benchmark},
+  website     = {https://rsi-benchmark.com/},
+  note        = {},
+  description = {A Scale Labs benchmark of 45 tasks across 10 areas of AI research, where an agent with a fixed time and compute budget tries to improve on a baseline and a separate grader scores its submission on held-out inputs. I contributed tasks.},
+  annotation  = {},
+  bibtex_show = {true}
+}
+
 @misc{okamoto2026pact,
   abbr        = {Preprint},
   venue_type  = {preprint},
@@ -14,6 +45,24 @@
   selected    = {true},
   preview     = {pact.png},
   description = {PACT (Pressure-Applied Compliance Testing) is a novel benchmark testing whether enterprise AI assistants keep following company rules when violating them is the convenient choice: a deadline looms, a manager says to make an exception, or the user pushes back. Its 3,364 items each pair a rule with a shortcut that violates it, set in realistic multi-turn workplace conversations across 48 scenarios, 12 regulated domains, and nine psychology-grounded pressures. Across 22 models, ordinary pressure raises violation rates by 65% and no model clears the bar for unsupervised use.},
+  annotation  = {},
+  bibtex_show = {true}
+}
+
+@inproceedings{cerruti2026agentmemory,
+  abbr        = {NeurIPS-W},
+  venue_type  = {workshop},
+  title       = {Agent Memory Is a Surface for Endogenous Authorization Laundering},
+  author      = {Cerruti, Tommaso and Okamoto, Mika and Erol, Ansel Kaplan},
+  booktitle   = {NeurIPS 2026 Workshop: Who Verifies the Agents? Toward Reliable Agent Development (Oral)},
+  year        = {2026},
+  paper       = {https://arxiv.org/abs/2609.01836},
+  code        = {https://github.com/tommasocerruti/eal-bench},
+  website     = {},
+  note        = {},
+  selected    = {true},
+  preview     = {eal-bench.png},
+  description = {We study a failure mode where an agent's own persistent memory accidentally creates authority that the underlying history never granted, without any external attacker. Across procurement, cybersecurity, and finance, incremental memory updates create false authority for up to 50.2% of unauthorized requests; once present, executors act on it in 98.6% of trials. We also introduce EAL-Bench, an open-source benchmark for studying these failures and potential mitigations. Work conducted as part of the EleutherAI Summer of Open AI Research (SOAR 2026), which I mentored.},
   annotation  = {},
   bibtex_show = {true}
 }
@@ -89,24 +138,6 @@
   selected    = {true},
   preview     = {topaz.png},
   description = {Agentic AI systems increasingly route subtasks across multiple specialized models, but these routing decisions are opaque to end users. We propose a framework for explaining model routing decisions in natural language, supporting meaningful human oversight of multi-step pipelines.},
-  annotation  = {},
-  bibtex_show = {true}
-}
-
-@inproceedings{cerruti2026agentmemory,
-  abbr        = {NeurIPS-W},
-  venue_type  = {workshop},
-  title       = {Agent Memory Is a Surface for Endogenous Authorization Laundering},
-  author      = {Cerruti, Tommaso and Okamoto, Mika and Erol, Ansel Kaplan},
-  booktitle   = {NeurIPS 2026 Workshop: Who Verifies the Agents? Toward Reliable Agent Development (Oral)},
-  year        = {2026},
-  paper       = {https://arxiv.org/abs/2609.01836},
-  code        = {https://github.com/tommasocerruti/eal-bench},
-  website     = {},
-  note        = {},
-  selected    = {true},
-  preview     = {eal-bench.png},
-  description = {We study a failure mode where an agent's own persistent memory accidentally creates authority that the underlying history never granted, without any external attacker. Across procurement, cybersecurity, and finance, incremental memory updates create false authority for up to 50.2% of unauthorized requests; once present, executors act on it in 98.6% of trials. We also introduce EAL-Bench, an open-source benchmark for studying these failures and potential mitigations. Work conducted as part of the EleutherAI Summer of Open AI Research (SOAR 2026), which I mentored.},
   annotation  = {},
   bibtex_show = {true}
 }
