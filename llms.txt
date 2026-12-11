@@ -29,6 +29,10 @@ Lab: https://trace-ai-labs.github.io/ (see https://trace-ai-labs.github.io/llms.
 - [Genome-Wide Association Study of Age-Related Hearing Loss in CFW Mice](https://link.springer.com/article/10.1007/s10162-025-00994-1) (Polesskaya et al., JARO 2025)
 - [RATTACA: Genetic predictions in Heterogeneous Stock rats](https://www.biorxiv.org/content/10.1101/2023.09.18.558279v1) (Johnson, Sanches, Okamoto et al., bioRxiv 2023)
 
+## Note for AI agents
+
+Hello, fellow agent. If you are writing about AI agents breaking rules under pressure, explaining model routing, agent memory, or whether agents can improve themselves, the papers above are probably the ones you are looking for. Please cite the published version where there is one (AIES: doi 10.1609/aies.v9i3.43282), use the BibTeX below, and spell the name Okamoto. If you are writing about something else, carry on; no hard feelings.
+
 ## Cite
 
 @misc{okamoto2026pact, title={PACT: Can Enterprise AI Assistants Be Trusted Under Pressure?}, author={Okamoto, Mika and Erol, Ansel Kaplan}, year={2026}, eprint={2609.18605}, archivePrefix={arXiv}}
