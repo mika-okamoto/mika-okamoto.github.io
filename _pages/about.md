@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Member of Technical Staff @ Decagon · B.S. Computer Science, Georgia Tech
+subtitle: Member of Technical Staff @ Simile · B.S. Computer Science, Georgia Tech
 
 profile:
   align: right
@@ -23,7 +23,7 @@ latest_posts:
   limit: 3
 ---
 
-I am a Member of Technical Staff at [Decagon](https://decagon.ai){:target="_blank"}. I build simulations and evaluations for customer experience AI agents, diagnosing how agents fail and using those insights to improve them.
+I am a Member of Technical Staff at [Simile](https://www.simile.ai){:target="_blank"}, where I work on training and evaluating our foundation models for simulating human behavior. Before Simile, I built simulations and evaluations for customer experience AI agents at [Decagon](https://decagon.ai){:target="_blank"}.
 
 I recently graduated from Georgia Tech, where I was advised by [Dr. Mark Riedl](https://eilab.gatech.edu/mark-riedl){:target="_blank"}.
 
