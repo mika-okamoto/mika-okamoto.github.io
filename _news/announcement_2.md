@@ -6,4 +6,3 @@ related_posts: false
 ---
 
 **FLaME** (Holistic Finance Language Model Evaluation) accepted to **[ACL Findings 2025](https://2025.aclweb.org/)**!
-
