@@ -37,6 +37,12 @@ ninja.data = [{
           section: "News",},{id: "news-new-preprint-pact-can-enterprise-ai-assistants-be-trusted-under-pressure-a-novel-benchmark-testing-whether-ai-assistants-follow-enterprise-rules-and-regulations-despite-pressures-check-out-the-website-paper-and-code",
           title: 'New preprint: PACT: Can Enterprise AI Assistants Be Trusted Under Pressure? A novel...',
           description: "",
+          section: "News",},{id: "news-agent-memory-is-a-surface-for-endogenous-authorization-laundering-led-by-tommaso-cerruti-through-eleutherai-soar-2026-which-i-mentored-was-accepted-as-an-oral-at-the-neurips-2026-workshop-who-verifies-the-agents-toward-reliable-agent-development",
+          title: 'Agent Memory Is a Surface for Endogenous Authorization Laundering, led by Tommaso Cerruti...',
+          description: "",
+          section: "News",},{id: "news-two-new-benchmarks-i-contributed-tasks-to-are-out-both-testing-whether-ai-agents-can-do-ai-research-and-improve-themselves-rsi-bench-from-scale-labs-launch-post-and-rsi-exam-1-0-paper",
+          title: 'Two new benchmarks I contributed tasks to are out, both testing whether AI...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
