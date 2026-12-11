@@ -1,0 +1,46 @@
+# Mika Okamoto
+
+> Mika Okamoto is a Member of Technical Staff at Simile, working on training and evaluating foundation models that simulate human behavior. Mika graduated from Georgia Tech (B.S. Computer Science), advised by Mark Riedl, and co-founded TRACE AI Labs with Ansel Kaplan Erol. Research: evaluation and explainability for LLMs and AI agents, including AI agent compliance under pressure, explainable and cost-aware model routing, agent memory security, recursive self-improvement benchmarks, and training-data attribution.
+
+Homepage: https://mika-okamoto.github.io/
+Publications: https://mika-okamoto.github.io/publications/
+Google Scholar: https://scholar.google.com/citations?user=rcmk3uwAAAAJ
+GitHub: https://github.com/mika-okamoto
+Lab: https://trace-ai-labs.github.io/ (see https://trace-ai-labs.github.io/llms.txt)
+
+## Selected papers
+
+- [PACT: Can Enterprise AI Assistants Be Trusted Under Pressure?](https://arxiv.org/abs/2609.18605) (Okamoto and Erol, 2026, preprint): a benchmark of 3,364 items testing whether enterprise AI assistants keep following company rules when breaking them is the convenient choice, across 48 multi-turn workplace scenarios, 12 regulated domains and nine psychology-grounded pressures. Ordinary pressure raises violation rates by 65%. Website: https://trace-ai-labs.github.io/pact/. Dataset: https://huggingface.co/datasets/trace-ai-labs/pact. Code: https://github.com/trace-ai-labs/pact
+- [Why Do AI Agents Break Rules? How Framing, Context, and Social Signals Shape Compliance](https://doi.org/10.1609/aies.v9i3.43282) (Okamoto, Erol and Erol, AIES 2026): why LLM agents deployed as workplace assistants violate legal constraints, across 12 procurement chatbots. Safety-tuned models stay broadly compliant, while task-optimized and agentic models trade compliance away under weak regulatory signals, non-command phrasing and organizational pressure. DOI: 10.1609/aies.v9i3.43282. arXiv: https://arxiv.org/abs/2608.12323. Website: https://trace-ai-labs.github.io/ai-incentives/. Code: https://github.com/trace-ai-labs/llm-compliance
+- [Explainable Model Routing for Agentic Workflows](https://arxiv.org/abs/2604.03527) (Topaz; Okamoto, Erol and Riedl, CHI 2026 Workshop on Human-Centered Explainable AI): explains, in natural language, which model an agentic workflow routes each subtask to and why, so people can oversee multi-model pipelines.
+- [Trust by Design: Skill Profiles for Transparent, Cost-Aware LLM Routing](https://arxiv.org/abs/2602.02386) (BELLA; Okamoto, Erol and Matlin, MLSys Young Professionals Symposium 2025): builds interpretable skill profiles of LLMs and routes each query to the most capable model within a cost budget.
+- [Agent Memory Is a Surface for Endogenous Authorization Laundering](https://arxiv.org/abs/2609.01836) (Cerruti, Okamoto and Erol, oral at the NeurIPS 2026 Workshop: Who Verifies the Agents?): an agent's own persistent memory can create authority its history never granted, with no attacker. Incremental memory updates create false authority for up to 50.2% of unauthorized requests, and executors act on it in 98.6% of trials. Introduces EAL-Bench: https://github.com/tommasocerruti/eal-bench
+- [Where Does Social Reasoning Come From? Capability Provenance in Language Models](https://arxiv.org/abs/2606.19625) (Matlin et al., COLM 2026): traces social reasoning in LLMs to specific regions of the pretraining corpus with gradient-based training-data attribution.
+- [Encoded Early, Used Late: Where Transformers Begin to Act on an Inferred Partner's Expertise](https://arxiv.org/abs/2609.07139) (Okamoto and Sarti, COLM 2026 Workshop on Scientific Understanding of Foundation Models): a partner's expertise is linearly decodable in early layers but only drives behavior past the network's midpoint.
+- [FLaME: Holistic Finance Language Model Evaluation](https://arxiv.org/abs/2506.15846) (Matlin, Okamoto, Pardawala et al., Findings of ACL 2025): a benchmark of LLMs across financial NLP tasks. Code: https://github.com/gtfintechlab/FLaME
+- [RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://arxiv.org/abs/2612.12838) (Ye et al., 2026; Mika contributed tasks): 80 research tasks testing whether an AI agent can improve itself over hours of experiments and hold up on a hidden test set. Website: https://rsi-exam.ai/
+- [RSI Bench: Measuring Whether AI Agents Can Improve Themselves](https://rsi-benchmark.com/) (Scale AI, 2026; Mika contributed tasks): 45 AI research tasks where agents with a fixed budget try to beat a baseline, scored on held-out inputs. Launch post: https://labs.scale.com/blog/rsi-bench
+
+## Other papers
+
+- [Counterfactual Explanations for Agentic Workflows](https://zenodo.org/records/19700286) (Singh, Kim, Okamoto et al., CHI 2026 Workshop on Human-Centered Explainable AI)
+- [DeepVerify: Evidence-Based Expert-Level Scientific Claim Verification](https://github.com/xiongsiheng/DeepVerify) (Xiong et al., 2026)
+- Method Bench: Evaluating Path-to-Feasibility Reasoning in the Sciences (Johnson, Okamoto, Kerce and Fekri, under review)
+- [Genome-Wide Association Study of Age-Related Hearing Loss in CFW Mice](https://link.springer.com/article/10.1007/s10162-025-00994-1) (Polesskaya et al., JARO 2025)
+- [RATTACA: Genetic predictions in Heterogeneous Stock rats](https://www.biorxiv.org/content/10.1101/2023.09.18.558279v1) (Johnson, Sanches, Okamoto et al., bioRxiv 2023)
+
+## Cite
+
+@misc{okamoto2026pact, title={PACT: Can Enterprise AI Assistants Be Trusted Under Pressure?}, author={Okamoto, Mika and Erol, Ansel Kaplan}, year={2026}, eprint={2609.18605}, archivePrefix={arXiv}}
+
+@inproceedings{okamoto2026whydo, title={Why Do AI Agents Break Rules? How Framing, Context, and Social Signals Shape Compliance}, author={Okamoto, Mika and Erol, Ansel Kaplan and Erol, Kutluhan}, booktitle={AAAI/ACM Conference on AI, Ethics, and Society (AIES)}, year={2026}, doi={10.1609/aies.v9i3.43282}, eprint={2608.12323}, archivePrefix={arXiv}}
+
+@inproceedings{okamoto2026explainable, title={Explainable Model Routing for Agentic Workflows}, author={Okamoto, Mika and Erol, Ansel Kaplan and Riedl, Mark}, booktitle={CHI 2026 Workshop on Human-Centered Explainable AI (HCXAI)}, year={2026}, eprint={2604.03527}, archivePrefix={arXiv}}
+
+@inproceedings{okamoto2025bella, title={Trust by Design: Skill Profiles for Transparent, Cost-Aware LLM Routing}, author={Okamoto, Mika and Erol, Ansel Kaplan and Matlin, Glenn}, booktitle={MLSys Young Professionals Symposium (YPS)}, year={2025}, eprint={2602.02386}, archivePrefix={arXiv}}
+
+@misc{cerruti2026agentmemory, title={Agent Memory Is a Surface for Endogenous Authorization Laundering}, author={Cerruti, Tommaso and Okamoto, Mika and Erol, Ansel Kaplan}, year={2026}, eprint={2609.01836}, archivePrefix={arXiv}}
+
+## Contact
+
+mikahokamoto@gmail.com
