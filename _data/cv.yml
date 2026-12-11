@@ -119,7 +119,7 @@ cv:
         publisher: "Preprint"
         summary: "Xiong, S., Gungordu, O., Johnson, B., Okamoto, M., Kerce, J. C., & Fekri, F."
 
-      - title: "FLaME: Holistic Finance Language Model Evaluation"
+      - title: "Financial Language Model Evaluation (FLaME)"
         date: "2025"
         url: "https://arxiv.org/abs/2506.15846"
         publisher: "ACL Findings 2025"
